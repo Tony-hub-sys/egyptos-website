@@ -2,8 +2,11 @@ import { NextRequest, NextResponse } from "next/server";
 
 // Optional AI feedback for the German A1 exam. Uses the Google
 // Gemini free tier if GEMINI_API_KEY is set in the environment.
-// If no key is configured (or the call fails), it returns
-// { available: false } and the exam falls back to heuristic marking.
+// Tries several current models and falls back gracefully: if no key
+// is set or every call fails, it returns { available: false } and the
+// exam shows heuristic marking only.
+
+const MODELS = ["gemini-2.0-flash", "gemini-2.5-flash", "gemini-flash-latest", "gemini-1.5-flash"];
 
 export async function POST(req: NextRequest) {
   const key = process.env.GEMINI_API_KEY;
@@ -26,23 +29,25 @@ Writing (email task):
 Speaking answers (transcribed):
 """${body.speaking?.slice(0, 1500) || "(no answer)"}"""`;
 
-  try {
-    const r = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${key}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-        }),
-      }
-    );
-    const data = await r.json();
-    const feedback: string | undefined =
-      data?.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (!feedback) return NextResponse.json({ available: false });
-    return NextResponse.json({ available: true, feedback: feedback.trim() });
-  } catch {
-    return NextResponse.json({ available: false });
+  for (const model of MODELS) {
+    try {
+      const r = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+        }
+      );
+      if (!r.ok) continue;
+      const data = await r.json();
+      const feedback: string | undefined =
+        data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (feedback) return NextResponse.json({ available: true, feedback: feedback.trim() });
+    } catch {
+      // try next model
+    }
   }
+
+  return NextResponse.json({ available: false });
 }
