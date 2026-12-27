@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import {
   GraduationCap,
   MessageSquare,
@@ -22,11 +23,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/academy"),
         title: "أكاديمية اللغات — برنامج الإنجليزية في 18 أسبوعًا",
         description:
           "انضم إلى برنامجنا الرئيسي للمحادثة والكتابة بالإنجليزية في 18 أسبوعًا بمركز إيجيبتوس في مطروح. مجموعات صغيرة، مدرّسون خبراء، واختبار تحديد مستوى مجاني.",
       }
     : {
+        alternates: pageAlternates(lang, "/academy"),
         title: "Language Academy — 18-Week English Program",
         description:
           "Join the flagship 18-Week English Conversation and Writing Program at Egyptos Centre in Matrouh. Small groups, expert instructors, free placement test.",

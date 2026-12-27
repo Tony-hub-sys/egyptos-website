@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "cta": "translation",
+  "en": {
+    "title": "How to prepare your documents for certified translation",
+    "description": "What to send your translator, how to photograph it, and what to ask the embassy or university first, so you only pay once.",
+    "blocks": [
+      { "type": "p", "text": "Most delays in document translation come from the photos and the names, not from the translation. Ten minutes of preparation usually prevents both." },
+      { "type": "h2", "text": "Ask the receiving side first" },
+      { "type": "p", "text": "Every embassy, university and employer sets its own rules. Before you order, ask them these questions and keep the written answer:" },
+      { "type": "ul", "items": ["Which language must the translation be in?", "Who may certify it: any translation office, or only an approved or sworn translator?", "Does the original need to be legalised before it is translated?", "Do they want a paper copy with an ink stamp, or is a PDF enough?", "Is there a limit on how old the document or translation can be?"] },
+      { "type": "p", "text": "The order matters. If the original gets a new stamp after translation, the translation no longer matches it and may have to be redone." },
+      { "type": "h2", "text": "Send photos that can be read" },
+      { "type": "ul", "items": ["Lay the page flat in daylight, with no shadow and no flash.", "Show all four corners.", "Photograph the back too, even if it only has a stamp.", "Zoom in on stamps, seals and handwriting. If you can't read them, the translator probably can't either.", "On WhatsApp, send the file as a document, not a photo, so it isn't compressed."] },
+      { "type": "h2", "text": "Send your passport page" },
+      { "type": "p", "text": "One Arabic name can be written several ways in English. The translation should follow your passport, for you and for any family member named in the document. If older papers use a different spelling, say so at the start." },
+      { "type": "h2", "text": "Say where it is going, and when" },
+      { "type": "p", "text": "Tell the translator the country, the purpose and the real deadline. Then check names, dates and numbers yourself before the final copy is stamped." }
+    ]
+  },
+  "ar": {
+    "title": "كيف تجهّز مستنداتك للترجمة المعتمدة؟",
+    "description": "ماذا ترسل إلى المترجم، وكيف تصوّر الأوراق، وماذا تسأل السفارة أو الجامعة أولًا حتى لا تدفع مرتين.",
+    "blocks": [
+      { "type": "p", "text": "أغلب التأخير في ترجمة المستندات سببه الصور والأسماء، لا الترجمة نفسها. وعشر دقائق من التجهيز تكفي عادةً لتجنب المشكلتين." },
+      { "type": "h2", "text": "اسأل الجهة المستلمة أولًا" },
+      { "type": "p", "text": "لكل سفارة أو جامعة أو جهة عمل شروطها. قبل أن تطلب الترجمة، اسألهم الأسئلة التالية واحتفظ بالرد مكتوبًا:" },
+      { "type": "ul", "items": ["ما اللغة المطلوبة للترجمة؟", "من يحق له اعتمادها: أي مكتب ترجمة، أم مترجم محلف أو معتمد لديهم فقط؟", "هل يجب توثيق الأصل قبل ترجمته؟", "هل يريدون نسخة ورقية بختم حي، أم يكفي ملف PDF؟", "هل توجد مدة صلاحية للمستند أو للترجمة؟"] },
+      { "type": "p", "text": "الترتيب مهم. إذا أضيف ختم جديد إلى الأصل بعد الترجمة، فلن تطابقه الترجمة، وقد تحتاج إلى إعادتها." },
+      { "type": "h2", "text": "أرسل صورًا مقروءة" },
+      { "type": "ul", "items": ["ضع الورقة مفرودة في ضوء النهار، بلا ظل وبلا فلاش.", "أظهر الزوايا الأربع كلها.", "صوّر ظهر الورقة أيضًا، حتى لو لم يكن عليه سوى ختم.", "صوّر الأختام والكتابة اليدوية عن قرب. ما لا تستطيع قراءته لن يستطيع المترجم قراءته غالبًا.", "على واتساب، أرسل الملف كمستند لا كصورة حتى لا تقل جودته."] },
+      { "type": "h2", "text": "أرسل صفحة جواز السفر" },
+      { "type": "p", "text": "الاسم العربي الواحد يمكن كتابته بالإنجليزية بأكثر من طريقة. والأصل أن تتبع الترجمة ما في جواز السفر، لك ولأي فرد من أسرتك مذكور في المستند. وإذا كانت لديك أوراق قديمة بكتابة مختلفة، فأخبر المترجم من البداية." },
+      { "type": "h2", "text": "حدد الجهة والموعد" },
+      { "type": "p", "text": "أخبر المترجم بالدولة والغرض والموعد النهائي الحقيقي. ثم راجع الأسماء والتواريخ والأرقام بنفسك قبل ختم النسخة النهائية." }
+    ]
+  },
+  "sources": []
+}

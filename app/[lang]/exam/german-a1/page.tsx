@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
 import GermanA1Exam from "@/components/GermanA1Exam";
 
@@ -11,11 +12,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/exam/german-a1"),
         title: "اختبار الألمانية A1 (بتنسيق جوته)",
         description:
           "اختبار تجريبي كامل للغة الألمانية بمستوى A1 بتنسيق شهادة جوته (Start Deutsch 1): استماع وقراءة وكتابة ومحادثة، في مركز إيجيبتوس.",
       }
     : {
+        alternates: pageAlternates(lang, "/exam/german-a1"),
         title: "German A1 Exam (Goethe Format)",
         description:
           "A full German A1 practice exam in the Goethe-Zertifikat A1 (Start Deutsch 1) format — Listening, Reading, Writing, and Speaking — at Egyptos Centre.",

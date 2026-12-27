@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
+import WhatsAppSend from "@/components/WhatsAppSend";
+import { getSource } from "@/lib/source";
 import type { Dictionary } from "@/lib/dictionaries";
 
 const inputCls =
@@ -10,18 +12,21 @@ const inputCls =
 
 export default function ContactForm({ t }: { t: Dictionary["forms"]["contact"] }) {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [waText, setWaText] = useState("");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("loading");
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form).entries());
+    const source = getSource();
+    setWaText([data.name, data.subject, data.message].filter(Boolean).join("\n"));
 
     const { error } = await supabase.from("contact_messages").insert({
       name: data.name,
       email: data.email,
       subject: data.subject || null,
-      message: data.message,
+      message: source ? `${data.message}\n[source: ${source}]` : data.message,
     });
 
     if (error) {
@@ -38,6 +43,9 @@ export default function ContactForm({ t }: { t: Dictionary["forms"]["contact"] }
         <CheckCircle2 className="mx-auto h-12 w-12 text-green-600" />
         <h3 className="mt-4 text-xl font-semibold text-green-800">{t.successTitle}</h3>
         <p className="mt-2 text-green-700">{t.successBody}</p>
+        <div className="mt-6">
+          <WhatsAppSend label={t.whatsappSend} message={waText} />
+        </div>
         <button
           onClick={() => setStatus("idle")}
           className="mt-6 text-sm font-semibold text-green-700 underline hover:text-green-800"
@@ -80,10 +88,13 @@ export default function ContactForm({ t }: { t: Dictionary["forms"]["contact"] }
       </div>
 
       {status === "error" && (
+        <div className="space-y-3">
         <p className="flex items-center gap-2 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle className="h-4 w-4 shrink-0" />
           {t.error}
         </p>
+          <WhatsAppSend label={t.whatsappError} message={waText} />
+        </div>
       )}
 
       <button

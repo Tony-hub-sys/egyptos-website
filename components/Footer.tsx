@@ -27,6 +27,8 @@ export default function Footer({ lang, dict }: { lang: string; dict: Dictionary 
             <li><Link href={`/${lang}/translation`} className="hover:text-white">{f.linkTranslation}</Link></li>
             <li><Link href={`/${lang}/academy`} className="hover:text-white">{f.linkAcademy}</Link></li>
             <li><Link href={`/${lang}/placement`} className="hover:text-white">{f.linkPlacement}</Link></li>
+            {lang === "en" && <li><Link href="/en/pricing" className="hover:text-white">{dict.nav.pricing}</Link></li>}
+            <li><Link href={`/${lang}/articles`} className="hover:text-white">{dict.nav.articles}</Link></li>
             <li><Link href={`/${lang}/translation#quote`} className="hover:text-white">{f.linkQuote}</Link></li>
             <li><Link href={`/${lang}/about`} className="hover:text-white">{f.linkAbout}</Link></li>
           </ul>

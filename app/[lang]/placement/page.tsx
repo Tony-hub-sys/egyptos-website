@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { ClipboardCheck, ArrowRight, Clock, GraduationCap } from "lucide-react";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
 import { placementTests } from "@/lib/placement-data";
@@ -13,11 +14,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/placement"),
         title: "اختبار تحديد المستوى",
         description:
           "أجرِ اختبار تحديد المستوى المجاني في الإنجليزية والألمانية والفرنسية والإيطالية والصينية واحصل على مستواك وفق الإطار الأوروبي المرجعي للغات.",
       }
     : {
+        alternates: pageAlternates(lang, "/placement"),
         title: "Language Placement Test",
         description:
           "Take a free placement test in English, German, French, Italian, or Chinese and get your CEFR level instantly at Egyptos Centre.",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { MapPin, Target, Heart, Award, ArrowRight } from "lucide-react";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
 
@@ -14,11 +15,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/about"),
         title: "من نحن",
         description:
           "قصة مركز إيجيبتوس للغات والترجمة — نخدم مطروح، مصر بخدمات الترجمة وتعليم اللغات منذ عام 2016.",
       }
     : {
+        alternates: pageAlternates(lang, "/about"),
         title: "About Us",
         description:
           "The story of Egyptos Centre for Languages and Translation — serving Matrouh, Egypt with translation services and language education since 2016.",

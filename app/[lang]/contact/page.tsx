@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
@@ -13,11 +14,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/contact"),
         title: "اتصل بنا",
         description:
           "تواصل مع مركز إيجيبتوس للغات والترجمة في مطروح، مصر — زرنا، اتصل بنا، راسلنا عبر واتساب، أو أرسل لنا رسالة عبر الإنترنت.",
       }
     : {
+        alternates: pageAlternates(lang, "/contact"),
         title: "Contact Us",
         description:
           "Contact Egyptos Centre for Languages and Translation in Matrouh, Egypt — visit us, call, message on WhatsApp, or send us a message online.",

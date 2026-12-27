@@ -12,9 +12,20 @@ import {
 } from "lucide-react";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
 const serviceIcons = [FileText, Mic, PenLine];
 const featureIcons = [Clock, Users, PenLine, Award];
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { alternates: pageAlternates(lang, "") };
+}
 
 export default async function HomePage({
   params,
@@ -148,7 +159,7 @@ export default async function HomePage({
                 {t.academy.ctaDiscover}
               </Link>
               <Link
-                href={`/${lang}/academy#placement`}
+                href={`/${lang}/placement`}
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 px-6 py-3 font-semibold text-white transition-colors hover:bg-white/10"
               >
                 {t.academy.ctaPlacement}

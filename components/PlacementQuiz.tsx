@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { estimateLevel, type LanguageTest, type CEFR } from "@/lib/placement-data";
+import WhatsAppSend from "@/components/WhatsAppSend";
 import type { Dictionary } from "@/lib/dictionaries";
 import {
   ArrowRight,
@@ -43,6 +44,8 @@ export default function PlacementQuiz({
     0
   );
   const level: CEFR = estimateLevel(correct, total);
+
+  const waText = `${test.name} ${t.testLabel}: ${t.levelNames[level]} (${correct}/${total})`;
 
   function select(optionIdx: number) {
     setAnswers((prev) => {
@@ -192,6 +195,9 @@ export default function PlacementQuiz({
           <CheckCircle2 className="mx-auto h-12 w-12 text-green-600" />
           <h3 className="mt-4 text-xl font-semibold text-green-800">{t.successTitle}</h3>
           <p className="mt-2 text-green-700">{t.successBody}</p>
+          <div className="mt-6">
+            <WhatsAppSend label={t.whatsappSend} message={waText} />
+          </div>
           <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
             <button
               onClick={retake}
@@ -226,10 +232,13 @@ export default function PlacementQuiz({
             </div>
 
             {leadStatus === "error" && (
+              <div className="space-y-3">
               <p className="flex items-center gap-2 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">
                 <AlertCircle className="h-4 w-4 shrink-0" />
                 {t.error}
               </p>
+                <WhatsAppSend label={t.whatsappError} message={waText} />
+              </div>
             )}
 
             <div className="flex flex-wrap items-center gap-4">

@@ -14,6 +14,8 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
     { href: `/${lang}`, label: dict.nav.home },
     { href: `/${lang}/translation`, label: dict.nav.translation },
     { href: `/${lang}/academy`, label: dict.nav.academy },
+    ...(lang === "en" ? [{ href: "/en/pricing", label: dict.nav.pricing }] : []),
+    { href: `/${lang}/articles`, label: dict.nav.articles },
     { href: `/${lang}/about`, label: dict.nav.about },
     { href: `/${lang}/contact`, label: dict.nav.contact },
   ];
@@ -39,12 +41,12 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
         </Link>
 
         {/* Desktop */}
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {links.map(({ href, label }) => (
             <li key={href}>
               <Link
                 href={href}
-                className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
+                className={`whitespace-nowrap rounded-md px-2 py-2 text-sm font-medium transition-colors xl:px-3 ${
                   pathname === href
                     ? "bg-brand-50 text-brand-700"
                     : "text-slate-600 hover:bg-slate-100 hover:text-brand-700"
@@ -57,7 +59,7 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
           <li>
             <Link
               href={switchHref}
-              className="flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-semibold text-brand-600 hover:bg-brand-50"
+              className="flex items-center gap-1.5 whitespace-nowrap rounded-md px-2 py-2 xl:px-3 text-sm font-semibold text-brand-600 hover:bg-brand-50"
               aria-label={otherLang === "ar" ? "التبديل إلى العربية" : "Switch to English"}
             >
               <Globe className="h-4 w-4" />
@@ -67,7 +69,7 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
           <li className="ms-2">
             <Link
               href={`/${lang}/translation#quote`}
-              className="rounded-lg bg-gold-500 px-4 py-2 text-sm font-semibold text-brand-900 shadow-sm transition-colors hover:bg-gold-400"
+              className="whitespace-nowrap rounded-lg bg-gold-500 px-4 py-2 text-sm font-semibold text-brand-900 shadow-sm transition-colors hover:bg-gold-400"
             >
               {dict.nav.quote}
             </Link>
@@ -75,7 +77,7 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
         </ul>
 
         {/* Mobile toggle */}
-        <div className="flex items-center gap-1 md:hidden">
+        <div className="flex items-center gap-1 lg:hidden">
           <Link
             href={switchHref}
             className="flex items-center gap-1 rounded-md px-2 py-2 text-sm font-semibold text-brand-600"
@@ -96,7 +98,7 @@ export default function Navbar({ lang, dict }: { lang: string; dict: Dictionary 
 
       {/* Mobile menu */}
       {open && (
-        <div className="border-t border-slate-200 bg-white md:hidden">
+        <div className="border-t border-slate-200 bg-white lg:hidden">
           <ul className="space-y-1 px-4 py-3">
             {links.map(({ href, label }) => (
               <li key={href}>

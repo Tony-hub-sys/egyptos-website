@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { FileText, Mic, PenLine, ShieldCheck, Clock, BadgeCheck } from "lucide-react";
 import QuoteForm from "@/components/QuoteForm";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
@@ -15,11 +16,13 @@ export async function generateMetadata({
   const { lang } = await params;
   return lang === "ar"
     ? {
+        alternates: pageAlternates(lang, "/translation"),
         title: "خدمات الترجمة والخدمات المؤسسية",
         description:
           "ترجمة معتمدة للوثائق، وترجمة فورية احترافية، وخدمات كتابة مؤسسية في مطروح، مصر. اطلب عرض سعر مجانيًا من مركز إيجيبتوس.",
       }
     : {
+        alternates: pageAlternates(lang, "/translation"),
         title: "Translation & Corporate Services",
         description:
           "Certified document translation, professional interpretation, and corporate writing services in Matrouh, Egypt. Request a free quote from Egyptos Centre.",

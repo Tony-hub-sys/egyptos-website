@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageAlternates } from "@/lib/seo";
 import { getDictionary, isLocale } from "@/lib/dictionaries";
 import { placementTests, testLanguageCodes } from "@/lib/placement-data";
 import PlacementQuiz from "@/components/PlacementQuiz";
@@ -13,10 +14,11 @@ export async function generateMetadata({
 }: {
   params: Promise<{ lang: string; language: string }>;
 }): Promise<Metadata> {
-  const { language } = await params;
+  const { lang, language } = await params;
   const test = placementTests[language];
   const name = test ? test.name : "Language";
   return {
+    alternates: pageAlternates(lang, `/placement/${language}`),
     title: `${name} Placement Test`,
     description: `Take the ${name} placement test at Egyptos Centre and get your CEFR level.`,
   };

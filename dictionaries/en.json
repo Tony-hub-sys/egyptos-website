@@ -3,6 +3,8 @@
     "home": "Home",
     "translation": "Translation",
     "academy": "Academy",
+    "pricing": "Prices",
+    "articles": "Articles",
     "about": "About",
     "contact": "Contact",
     "quote": "Get a Quote",
@@ -20,6 +22,67 @@
     "address": "Marsa Matrouh, Matrouh Governorate, Egypt",
     "rights": "Egyptos Centre for Languages and Translation, Matrouh. All rights reserved."
   },
+  "articles": {
+    "title": "Guides & Articles",
+    "subtitle": "Practical help with translation, language exams and studying abroad.",
+    "read": "Read",
+    "all": "All articles",
+    "updated": "Updated",
+    "sources": "Official sources",
+    "cta": {
+      "translation": {
+        "title": "Need a document translated?",
+        "body": "Send clear photos on WhatsApp and we'll reply with the price and delivery time.",
+        "button": "Send your document",
+        "message": "Hello Egyptos Centre! I need a document translated."
+      },
+      "courses": {
+        "title": "Want help reaching your score?",
+        "body": "Tell us your target score and test date, and we'll suggest a plan.",
+        "button": "Ask about courses",
+        "message": "Hello Egyptos Centre! I'd like to ask about a course."
+      },
+      "scholarship": {
+        "title": "Want help with your application?",
+        "body": "We prepare your CV and motivation letter with you, and translate the documents you need.",
+        "button": "Ask about the scholarship package",
+        "message": "Hello Egyptos Centre! I'd like help with a scholarship application."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Courses & Prices",
+    "subtitle": "Clear prices in Egyptian pounds. Message us on WhatsApp to book.",
+    "book": "Book on WhatsApp",
+    "youtube": "Watched us on YouTube? Use code YOUTUBE10 for 10% off any service.",
+    "packages": [
+      {
+        "name": "IELTS / TOEFL private course (20 hours)",
+        "price": "6,000 EGP",
+        "desc": "One-to-one lessons built around your target score and test date."
+      },
+      {
+        "name": "IELTS / TOEFL small-group course (20 hours)",
+        "price": "2,500 EGP per student",
+        "desc": "The same programme, in a small group."
+      },
+      {
+        "name": "Full mock test with band score and feedback",
+        "price": "800 EGP",
+        "desc": "Know your real level before test day."
+      },
+      {
+        "name": "Writing correction (5 essays)",
+        "price": "600 EGP",
+        "desc": "Detailed corrections and a band estimate for each essay."
+      },
+      {
+        "name": "Scholarship package: CV and motivation letter",
+        "price": "2,500 EGP",
+        "desc": "Certified translation of your documents is charged separately at our standard rate."
+      }
+    ]
+  },
   "whatsapp": {
     "label": "Chat with us on WhatsApp",
     "message": "Hello Egyptos Centre! I'd like to ask about your services."
@@ -29,7 +92,7 @@
       "badge": "Serving Matrouh since 2016",
       "title": "Where Language Opens",
       "titleHighlight": "Every Door",
-      "subtitle": "Egyptos Centre for Languages and Translation delivers certified translation, professional interpretation, and world-class language education — trusted by students, families, and businesses across Matrouh for nearly a decade.",
+      "subtitle": "Egyptos Centre for Languages and Translation delivers certified translation, professional interpretation, and world-class language education — trusted by students, families, and businesses across Matrouh since 2016.",
       "ctaCourses": "Explore Our Courses",
       "ctaQuote": "Request Translation Quote"
     },
@@ -135,16 +198,16 @@
       ]
     },
     "placement": {
-      "title": "Find your level in 15 minutes",
-      "subtitle": "Take our free online placement test and we'll recommend the right starting group for you — no obligation, results the same day.",
+      "title": "Find your level in about 5 minutes",
+      "subtitle": "Take our free online placement test and we'll recommend the right starting group for you — no obligation, instant result.",
       "cta": "Start the Placement Test",
-      "note": "Contact us and we'll send you the test link on WhatsApp or email."
+      "note": "Available in English, German, French, Italian and Chinese."
     }
   },
   "translationPage": {
     "hero": {
       "title": "Translation & Corporate Services",
-      "subtitle": "Nearly a decade of certified translation and professional communication services in Matrouh. Precise. Confidential. On time."
+      "subtitle": "Certified translation and professional communication services in Matrouh since 2016. Precise. Confidential. On time."
     },
     "services": [
       {
@@ -190,7 +253,7 @@
       { "title": "Our Promise", "desc": "Every document delivered on time and embassy-ready. Every student supported from placement test to completion certificate." }
     ],
     "rootedTitle": "Rooted in Matrouh",
-    "rootedBody": "Visit our centre, meet the team, and see why families and businesses across the governorate have trusted us for nearly a decade.",
+    "rootedBody": "Visit our centre, meet the team, and see why families and businesses across the governorate have trusted us since 2016.",
     "rootedCta": "Get in Touch"
   },
   "contactPage": {
@@ -259,7 +322,7 @@
       "no": "No",
       "feedbackTitle": "Examiner feedback",
       "feedbackLoading": "Getting feedback…",
-      "feedbackOff": "AI feedback is off. Add a free GEMINI_API_KEY in your Vercel project to enable examiner-style comments."
+      "feedbackOff": "Want a teacher to check your writing and speaking? Message us on WhatsApp."
     },
     "result": {
       "title": "Your result",
@@ -269,7 +332,7 @@
       "passHint": "The real Goethe A1 needs about 60% overall. Writing and Speaking are graded by a teacher.",
       "retake": "Retake the exam",
       "ctaCourses": "Explore our German course",
-      "ctaContact": "Book the official exam"
+      "ctaContact": "Ask about exam preparation"
     }
   },
   "placement": {
@@ -309,6 +372,8 @@
       "successBody": "Thank you! Our team will contact you with course recommendations for your level.",
       "retake": "Retake the test",
       "error": "Something went wrong. Please try again or contact us on WhatsApp.",
+      "whatsappSend": "Send it on WhatsApp too",
+      "whatsappError": "Send it on WhatsApp instead",
       "backToHub": "Choose another language"
     }
   },
@@ -330,6 +395,8 @@
       "sending": "Sending…",
       "successTitle": "Quote request received!",
       "successBody": "We'll get back to you within one business day. For urgent requests, message us on WhatsApp.",
+      "whatsappSend": "Send it on WhatsApp too",
+      "whatsappError": "Send it on WhatsApp instead",
       "another": "Submit another request",
       "error": "Something went wrong. Please try again or contact us on WhatsApp."
     },
@@ -345,6 +412,8 @@
       "sending": "Sending…",
       "successTitle": "Message sent!",
       "successBody": "Thank you for reaching out. We'll reply as soon as possible.",
+      "whatsappSend": "Send it on WhatsApp too",
+      "whatsappError": "Send it on WhatsApp instead",
       "another": "Send another message",
       "error": "Something went wrong. Please try again or contact us on WhatsApp."
     }

@@ -10,3 +10,10 @@ export const CENTRE = {
   phoneDisplay: "+20 127 207 5204",
   email: "tonytranslancer@gmail.com",
 };
+
+// Change this one line if a custom domain is attached later.
+export const SITE_URL = "https://egyptos-website.vercel.app";
+
+export function whatsappLink(message: string) {
+  return `https://wa.me/${CENTRE.whatsapp}?text=${encodeURIComponent(message)}`;
+}

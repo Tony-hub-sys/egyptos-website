@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-28",
+  "cta": "scholarship",
+  "en": {
+    "title": "Türkiye Bursları 2027: what to prepare before applications open",
+    "description": "Age limits, minimum grades and the documents to get ready now for the Türkiye Scholarships general application period.",
+    "blocks": [
+      { "type": "p", "text": "The official Türkiye Scholarships calendar puts the general application period between 10 January and 20 February. It does not name a year, so check the official site for the 2027 announcement before you rely on those dates." },
+      { "type": "p", "text": "Six weeks sounds long until a certificate needs replacing or a name is spelled two different ways. Do the paperwork first." },
+      { "type": "h2", "text": "Check that you qualify" },
+      { "type": "table", "head": ["Level", "Age", "Minimum grade"], "rows": [["Associate or bachelor's", "Under 21", "70%"], ["Master's", "Under 30", "75%"], ["PhD", "Under 35", "75%"]] },
+      { "type": "p", "text": "Medicine, dentistry and pharmacy need at least 90%. You must have graduated already, or be due to graduate before August." },
+      { "type": "h2", "text": "Documents to have ready" },
+      { "type": "ul", "items": ["A valid passport or national ID", "A recent personal photo", "Your diploma or temporary graduation certificate", "Your full transcript", "National or international exam results, if your programme asks for them"] },
+      { "type": "h2", "text": "Three checks that save time" },
+      { "type": "ol", "items": ["Compare the spelling of your name on every paper with your passport. If a translation is needed, give the translator the passport too.", "Scan the originals in colour, with all four corners and every stamp visible. Do the back of the page as well if it has stamps.", "Ask in the application system, or check its guide, whether your documents need translating and into which language. Don't pay for translation you don't need."] },
+      { "type": "note", "text": "Apply only through the official Türkiye Scholarships website. We help with your CV, motivation letter and translation. We can't influence the decision, and nobody else can either." }
+    ]
+  },
+  "ar": {
+    "title": "منحة الحكومة التركية 2027: جهّز أوراقك قبل فتح باب التقديم",
+    "description": "شروط السن والحد الأدنى للدرجات والمستندات التي يحسن تجهيزها الآن للتقديم على منحة الحكومة التركية (Türkiye Bursları).",
+    "blocks": [
+      { "type": "p", "text": "يحدد التقويم الرسمي للمنحة التركية فترة التقديم العامة من 10 يناير إلى 20 فبراير، لكنه لا يذكر السنة. لذلك راجع إعلان 2027 على الموقع الرسمي قبل أن تعتمد على هذين التاريخين." },
+      { "type": "p", "text": "ستة أسابيع تبدو مدة طويلة، إلى أن تحتاج إلى استخراج شهادة من جديد أو تكتشف أن اسمك مكتوب بطريقتين مختلفتين. ابدأ بالأوراق." },
+      { "type": "h2", "text": "تأكد أولًا من انطباق الشروط" },
+      { "type": "table", "head": ["المرحلة", "السن", "الحد الأدنى للدرجات"], "rows": [["الدبلوم المتوسط أو البكالوريوس", "أقل من 21 سنة", "70%"], ["الماجستير", "أقل من 30 سنة", "75%"], ["الدكتوراه", "أقل من 35 سنة", "75%"]] },
+      { "type": "p", "text": "كليات الطب وطب الأسنان والصيدلة تتطلب 90% على الأقل. ويجب أن تكون قد تخرجت بالفعل، أو أن يكون تخرجك قبل شهر أغسطس." },
+      { "type": "h2", "text": "المستندات المطلوب تجهيزها" },
+      { "type": "ul", "items": ["جواز سفر سارٍ أو بطاقة رقم قومي", "صورة شخصية حديثة", "شهادة التخرج أو شهادة التخرج المؤقتة", "بيان الدرجات كاملًا", "نتائج الاختبارات الوطنية أو الدولية إذا طلبها البرنامج"] },
+      { "type": "h2", "text": "ثلاث مراجعات توفر عليك الوقت" },
+      { "type": "ol", "items": ["قارن كتابة اسمك في كل ورقة بجواز السفر. وإذا احتجت إلى ترجمة، فأعطِ المترجم صورة الجواز أيضًا.", "امسح الأصول ضوئيًا بالألوان، مع ظهور الزوايا الأربع وكل الأختام. وامسح ظهر الورقة أيضًا إذا كان عليه أختام.", "راجع دليل نظام التقديم لتعرف هل تحتاج مستنداتك إلى ترجمة وإلى أي لغة. لا تدفع مقابل ترجمة لا تحتاج إليها."] },
+      { "type": "note", "text": "التقديم يكون من الموقع الرسمي للمنحة فقط. نحن نساعدك في السيرة الذاتية وخطاب الدافع والترجمة، ولا نستطيع نحن ولا غيرنا التأثير في قرار القبول." }
+    ]
+  },
+  "sources": [
+    { "title": "Türkiye Scholarships: calendar", "url": "https://www.turkiyeburslari.gov.tr/calendar" },
+    { "title": "Türkiye Scholarships: criteria and programmes", "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms" }
+  ]
+}
