@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "cta": "courses",
+  "en": {
+    "title": "IELTS or TOEFL? How to choose from Egypt in 2027",
+    "description": "The new TOEFL 1 to 6 scores, IELTS fees in Egypt, UK visa rules and a simple way to pick the right test before you pay.",
+    "blocks": [
+      { "type": "p", "text": "Start with the place you are applying to, not with the test. If your university, scholarship or visa office accepts only one of them, the choice is made. If it accepts both, choose the format that suits you." },
+      { "type": "h2", "text": "TOEFL has changed" },
+      { "type": "p", "text": "The TOEFL iBT was updated on 21 January 2026, so older books and videos may prepare you for a test that no longer exists. It now adjusts to your level as you go, takes about two hours, and includes new tasks such as building a sentence, writing an email and taking a short interview." },
+      { "type": "p", "text": "Scores now run from 1 to 6 in half points. Your total is the average of the four sections. Until January 2028, reports also show a comparable total on the old 0 to 120 scale, because many universities still publish their requirement that way." },
+      { "type": "table", "head": ["New TOEFL total", "Old TOEFL total", "CEFR level"], "rows": [["4", "72 to 85", "B2"], ["4.5", "86 to 94", "B2"], ["5", "95 to 106", "C1"], ["5.5", "107 to 113", "C1"], ["6", "114 or more", "C2"]] },
+      { "type": "h2", "text": "The two tests side by side" },
+      { "type": "table", "head": ["", "IELTS", "TOEFL iBT"], "rows": [["Length", "About 2 hours 45 minutes", "About 2 hours"], ["Speaking", "A live conversation with an examiner, 11 to 14 minutes", "Computer tasks: listen and repeat, then an interview, about 8 minutes"], ["Writing", "Two longer tasks in 60 minutes", "Short tasks in about 23 minutes"], ["Score", "Bands up to 9", "1 to 6"]] },
+      { "type": "h2", "text": "If you need a visa for the UK" },
+      { "type": "p", "text": "When the visa itself requires a Secure English Language Test, TOEFL is not among the tests named in the UK guidance for applicants abroad. IELTS is, but it must be the version called IELTS for UKVI, not ordinary IELTS. For a degree, a UK university may assess your English itself and accept another test. Ask it in writing before you book." },
+      { "type": "h2", "text": "Fees and places in Egypt" },
+      { "type": "p", "text": "These are the IELTS fees we found on the organisers' own Egypt pages on 28 December 2026. They can change, so check before you pay." },
+      { "type": "table", "head": ["Test", "British Council", "IDP"], "rows": [["IELTS Academic or General Training", "EGP 10,200", "EGP 9,400"], ["IELTS for UKVI", "EGP 11,500", "EGP 9,850"]] },
+      { "type": "p", "text": "Both organisers list a centre in Alexandria. We found no centre in Marsa Matrouh on the pages we checked, so allow for travel. For TOEFL, choose Egypt on the official fees page to see the current price; we could not confirm it for this article." },
+      { "type": "h2", "text": "A simple way to decide" },
+      { "type": "ol", "items": ["Write down every place you will apply to, with the test, version and score each one accepts.", "Check the minimum for each section, not only the total.", "If both tests are accepted, try one timed practice test of each. Make sure the TOEFL one is the 2026 format.", "Count back from your deadline. Leave time for preparation, for results and for a second attempt.", "Book with the document you will carry on test day, and make sure it is valid."] },
+      { "type": "h2", "text": "If one IELTS skill lets you down" },
+      { "type": "p", "text": "If you took IELTS on computer, One Skill Retake lets you repeat a single section within 60 days, once per test, at selected centres. Each institution has its own policy on it, so ask yours first." },
+      { "type": "note", "text": "IELTS results are valid for two years. Test too early and the result may expire before you use it. We prepare students for both tests, but we don't run the exams and can't promise a score." }
+    ]
+  },
+  "ar": {
+    "title": "آيلتس أم توفل؟ كيف تختار وأنت في مصر في 2027",
+    "description": "نظام درجات التوفل الجديد، وشروط تأشيرة بريطانيا، ومراكز الآيلتس في مصر، وخطوات بسيطة لاختيار الاختبار المناسب قبل أن تدفع.",
+    "blocks": [
+      { "type": "p", "text": "ابدأ بالجهة التي ستقدم إليها، لا بالاختبار. فإذا كانت الجامعة أو المنحة أو جهة التأشيرة تقبل اختبارًا واحدًا فقط، فقد حُسم الأمر. وإذا كانت تقبل الاثنين، فاختر ما يناسب طريقتك." },
+      { "type": "h2", "text": "اختبار التوفل تغيّر" },
+      { "type": "p", "text": "تغيّر اختبار TOEFL iBT ابتداءً من 21 يناير 2026، ولذلك قد تجهّزك الكتب والفيديوهات القديمة لاختبار لم يعد موجودًا. أصبح مستوى الأسئلة يتكيف مع مستواك أثناء الاختبار، ومدته نحو ساعتين، وفيه مهام جديدة مثل تركيب جملة وكتابة بريد إلكتروني وإجراء مقابلة قصيرة." },
+      { "type": "p", "text": "الدرجة الآن من 1 إلى 6 بأنصاف الدرجات، والمجموع هو متوسط الأقسام الأربعة. وحتى يناير 2028 ستظهر في النتيجة أيضًا درجة تقريبية على المقياس القديم (من 0 إلى 120)، لأن جامعات كثيرة ما زالت تعلن شروطها به." },
+      { "type": "table", "head": ["المجموع الجديد", "المجموع القديم", "المستوى الأوروبي"], "rows": [["4", "من 72 إلى 85", "B2"], ["4.5", "من 86 إلى 94", "B2"], ["5", "من 95 إلى 106", "C1"], ["5.5", "من 107 إلى 113", "C1"], ["6", "114 فأكثر", "C2"]] },
+      { "type": "h2", "text": "مقارنة سريعة بين الاختبارين" },
+      { "type": "table", "head": ["", "آيلتس", "توفل"], "rows": [["المدة", "نحو ساعتين و45 دقيقة", "نحو ساعتين"], ["المحادثة", "حوار مباشر مع ممتحن، من 11 إلى 14 دقيقة", "مهام على الكمبيوتر: استمع وكرّر، ثم مقابلة، نحو 8 دقائق"], ["الكتابة", "مهمتان طويلتان في 60 دقيقة", "مهام قصيرة في نحو 23 دقيقة"], ["الدرجة", "حتى 9", "من 1 إلى 6"]] },
+      { "type": "h2", "text": "إذا كنت تحتاج إلى تأشيرة بريطانيا" },
+      { "type": "p", "text": "عندما تشترط التأشيرة نفسها اختبار لغة معتمدًا من الحكومة البريطانية (SELT)، فالتوفل ليس من الاختبارات المذكورة في الإرشادات الرسمية للمتقدمين من خارج بريطانيا. أما الآيلتس فمقبول، بشرط أن تحجز نسخة IELTS for UKVI لا الآيلتس العادي. وفي الدراسة الجامعية يمكن للجامعة البريطانية أن تقيّم لغتك بنفسها وتقبل اختبارًا آخر، فاسألها كتابةً قبل الحجز." },
+      { "type": "h2", "text": "الرسوم والأماكن في مصر" },
+      { "type": "p", "text": "ينظم الآيلتس في مصر المجلس الثقافي البريطاني ومؤسسة IDP، ورسومهما مختلفة، فقارن بين صفحتيهما الرسميتين قبل الحجز. الروابط في نهاية المقال." },
+      { "type": "p", "text": "للجهتين مركز في الإسكندرية، ولم نجد مركزًا في مرسى مطروح في الصفحات التي راجعناها، فاحسب وقت السفر وتكلفته. أما التوفل فاختر مصر في صفحة الرسوم الرسمية لتعرف السعر الحالي، لأننا لم نتمكن من تأكيده وقت كتابة المقال." },
+      { "type": "h2", "text": "كيف تقرر؟" },
+      { "type": "ol", "items": ["اكتب كل جهة ستقدم إليها، وبجانبها الاختبار والنسخة والدرجة التي تقبلها.", "راجع الحد الأدنى لكل مهارة، لا المجموع فقط.", "إذا كان الاختباران مقبولين، فجرّب نموذجًا كاملًا من كل منهما بالوقت الفعلي، وتأكد أن نموذج التوفل على نظام 2026.", "احسب الوقت من آخر موعد للتقديم إلى الوراء، واترك وقتًا للتحضير ولظهور النتيجة ولمحاولة ثانية.", "احجز بالوثيقة نفسها التي ستحملها يوم الاختبار، وتأكد أنها سارية."] },
+      { "type": "h2", "text": "إذا تعثرت في مهارة واحدة في الآيلتس" },
+      { "type": "p", "text": "إذا أديت الآيلتس على الكمبيوتر، فخدمة One Skill Retake تتيح لك إعادة مهارة واحدة خلال 60 يومًا، مرة واحدة لكل اختبار، وفي مراكز محددة. لكل جهة سياستها في قبولها، فاسأل جهتك أولًا." },
+      { "type": "note", "text": "نتيجة الآيلتس صالحة لمدة سنتين، فإذا اختبرت مبكرًا جدًا فقد تنتهي قبل أن تستخدمها. نحن نحضّر الطلاب للاختبارين، لكننا لا نعقد الاختبار نفسه ولا نستطيع أن نعدك بدرجة معينة." }
+    ]
+  },
+  "sources": [
+    { "title": "ETS: TOEFL iBT updates from January 2026", "url": "https://www.in.ets.org/toefl/test-takers/ibt/upcoming-updates-jan-2026.html" },
+    { "title": "ETS: TOEFL iBT content", "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html" },
+    { "title": "ETS: TOEFL score scale update", "url": "https://www.ets.org/toefl/institutions/ibt/score-scale-update.html" },
+    { "title": "ETS: TOEFL iBT fees", "url": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html" },
+    { "title": "IELTS: guide for test takers (PDF)", "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-guide-for-test-takers.pdf" },
+    { "title": "British Council: IELTS questions and answers", "url": "https://takeielts.britishcouncil.org/what-is-ielts/frequently-asked-questions" },
+    { "title": "British Council Egypt: IELTS fees and booking", "url": "https://www.britishcouncil.org.eg/en/exam/ielts/book-test" },
+    { "title": "British Council Egypt: One Skill Retake", "url": "https://www.britishcouncil.org.eg/en/exam/ielts/one-skill-retake" },
+    { "title": "IDP Egypt: IELTS dates and fees", "url": "https://ielts.idp.com/egypt/test-dates" },
+    { "title": "IELTS: British Council Alexandria", "url": "https://ielts.org/test-centres/british-council-alexandria-2" },
+    { "title": "IELTS: IDP Alexandria", "url": "https://ielts.org/test-centres/idp-alexandria-ielts-for-ukvi" },
+    { "title": "GOV.UK: Secure English Language Tests", "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt" },
+    { "title": "GOV.UK: Student visa, knowledge of English", "url": "https://www.gov.uk/student-visa/knowledge-of-english" }
+  ]
+}
