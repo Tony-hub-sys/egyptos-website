@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "cta": "translation",
+  "en": {
+    "title": "Certified translation for the UK, USA, Canada and Australia: what each one asks for",
+    "description": "What a translation must show for a UK, US, Canadian or Australian application, who may do it, and when you don't need one.",
+    "blocks": [
+      { "type": "p", "text": "\"Certified translation\" does not mean the same thing everywhere. A translation that suits a UK visa can be missing something Canada wants. These are the rules we found on official pages on 29 December 2026, written for people applying from Egypt." },
+      { "type": "h2", "text": "The short version" },
+      { "type": "table", "head": ["Country", "What the translation needs", "Watch out for"], "rows": [["UK", "The translator's confirmation that it is accurate, the date, full name, signature and contact details", "It must be a full translation that the Home Office can check"], ["USA", "A signed statement that the translation is accurate and that the translator is competent to translate", "At the Cairo embassy, Arabic papers may not need translating at all"], ["Canada", "A certified translator with a seal or stamp showing a membership number, or a sworn affidavit if no certified translator is available", "Relatives may not translate, even if it is their job"], ["Australia", "The translator's full name, address, phone number, and details of qualifications and experience", "Inside Australia, use a translator with NAATI accreditation"]] },
+      { "type": "h2", "text": "United Kingdom" },
+      { "type": "p", "text": "The government's guide for visitors asks for a full translation of any document that is not in English or Welsh. The Commonwealth Scholarship Commission gives its scholars the same list for the Student visa, and says a translation company can confirm and sign through an authorised official. A stamp alone, with no name, date or contact details, does not meet the list." },
+      { "type": "h2", "text": "United States" },
+      { "type": "p", "text": "It depends on who receives the papers. Anything sent to USCIS, the immigration service inside the US, needs a full English translation. The translator must certify that it is complete and accurate, and that they are competent to translate into English." },
+      { "type": "p", "text": "For an immigrant visa interview in Cairo, the embassy's checklist says only documents in neither English nor Arabic need a certified translation. For birth and marriage certificates, it asks Egyptian applicants for the original bilingual Arabic and English certificate. Read the line for each of your documents before you pay for a translation." },
+      { "type": "h2", "text": "Canada" },
+      { "type": "p", "text": "Canada's immigration department is the strictest of the four. Documents must be translated into English or French, and stamps and seals must be translated too. The points people miss:" },
+      { "type": "ul", "items": ["You can't translate your own papers. Neither can your relatives, including aunts, uncles and first cousins, or your representative or consultant.", "Outside Canada, use a translator who is officially recognised or authorised in the country where the work is done. The certification should be confirmed by a seal or stamp with a membership number from a professional translation association.", "If no certified translator is available, the translator swears an affidavit before a notary public or equivalent, covering the accuracy of the translation and their own language ability.", "If the translation was made from a certified photocopy, the translator must stamp both the photocopy and the translation."] },
+      { "type": "h2", "text": "Australia" },
+      { "type": "p", "text": "For documents attached to an online visa application, a translation done outside Australia must come from a qualified translator, who adds the details in the table above. Australian passport applications follow a different procedure, so don't use the visa rule for those." },
+      { "type": "h2", "text": "Before you order" },
+      { "type": "ol", "items": ["Find the current checklist for your exact visa or programme, and save a copy.", "Send it to the translator with your documents and your passport page.", "For Canada, ask any translator, including us, about membership and the affidavit before you pay.", "When you receive the translation, compare it with the table line by line. Check that stamps and handwritten notes are translated."] },
+      { "type": "note", "text": "Universities and professional bodies set their own rules, which can differ from the visa rules. A correct translation prevents one common problem, but it can't guarantee a visa. This is general information, not legal advice." }
+    ]
+  },
+  "ar": {
+    "title": "الترجمة المعتمدة لبريطانيا وأمريكا وكندا وأستراليا: ماذا تطلب كل دولة؟",
+    "description": "ما الذي يجب أن يظهر في الترجمة المعتمدة لكل دولة، ومن يحق له أن يترجم، ومتى لا تحتاج إلى ترجمة أصلًا.",
+    "blocks": [
+      { "type": "p", "text": "عبارة «ترجمة معتمدة» لا تعني الشيء نفسه في كل مكان. فالترجمة التي تكفي لتأشيرة بريطانيا قد ينقصها شيء تطلبه كندا. جمعنا هنا ما وجدناه في الصفحات الرسمية يوم 29 ديسمبر 2026، لمن يقدّم من مصر." },
+      { "type": "h2", "text": "الخلاصة" },
+      { "type": "table", "head": ["الدولة", "المطلوب في الترجمة", "انتبه"], "rows": [["بريطانيا", "إقرار المترجم بأن الترجمة دقيقة، والتاريخ، واسمه الكامل، وتوقيعه، وبيانات التواصل معه", "يجب أن تكون الترجمة كاملة، وأن تستطيع وزارة الداخلية البريطانية التحقق منها"], ["أمريكا", "إقرار موقّع بأن الترجمة دقيقة وأن المترجم مؤهل للترجمة", "في سفارة القاهرة قد لا تحتاج أوراقك العربية إلى ترجمة أصلًا"], ["كندا", "مترجم معتمد له ختم يظهر فيه رقم عضويته، أو إقرار مشفوع بيمين إذا لم يتوفر مترجم معتمد", "لا يُقبل أن يترجم لك أحد أقاربك، حتى لو كانت الترجمة مهنته"], ["أستراليا", "اسم المترجم الكامل وعنوانه ورقم هاتفه وتفاصيل مؤهلاته وخبرته", "داخل أستراليا، استعن بمترجم معتمد من هيئة NAATI"]] },
+      { "type": "h2", "text": "بريطانيا" },
+      { "type": "p", "text": "يطلب الدليل الحكومي لتأشيرة الزيارة ترجمة كاملة لكل مستند ليس بالإنجليزية أو الويلزية. وتذكر لجنة منح الكومنولث القائمة نفسها لطلابها عند التقديم على تأشيرة الدراسة، وتوضح أن شركة الترجمة يمكنها أن تقدم الإقرار ويوقّعه مسؤول مفوّض فيها. أما الختم وحده، بلا اسم ولا تاريخ ولا بيانات تواصل، فلا يستوفي المطلوب." },
+      { "type": "h2", "text": "أمريكا" },
+      { "type": "p", "text": "الأمر يتوقف على الجهة التي تستلم الأوراق. فكل ما يُرسل إلى دائرة الهجرة داخل أمريكا (USCIS) يحتاج إلى ترجمة إنجليزية كاملة، مع إقرار من المترجم بأنها كاملة ودقيقة وبأنه مؤهل للترجمة إلى الإنجليزية." },
+      { "type": "p", "text": "أما في مقابلة تأشيرة الهجرة في القاهرة، فتنص قائمة السفارة على أن الترجمة المعتمدة مطلوبة للمستندات التي ليست بالإنجليزية ولا بالعربية. وفي شهادات الميلاد والزواج تطلب من المصريين أصل الشهادة المزدوجة اللغة (عربي وإنجليزي). فراجع البند الخاص بكل مستند قبل أن تدفع مقابل ترجمته." },
+      { "type": "h2", "text": "كندا" },
+      { "type": "p", "text": "شروط دائرة الهجرة الكندية هي الأشد بين الدول الأربع. فالترجمة تكون إلى الإنجليزية أو الفرنسية، وتشمل الأختام أيضًا. وهذه نقاط يغفل عنها كثيرون:" },
+      { "type": "ul", "items": ["لا يحق لك أن تترجم أوراقك بنفسك، ولا يحق ذلك لأقاربك، ومنهم الأعمام والأخوال والعمات والخالات وأبناؤهم، ولا لوكيلك أو مستشار الهجرة الذي يتابع ملفك.", "خارج كندا، استعن بمترجم معترف به رسميًا أو مرخص في البلد الذي تتم فيه الترجمة. ويثبت اعتماده بختم يحمل رقم عضويته في جمعية مهنية للمترجمين.", "إذا لم يتوفر مترجم معتمد، يحلف المترجم أمام موثّق عام أو من يماثله على دقة الترجمة وعلى إجادته للغة، ويُرفق هذا الإقرار بالترجمة.", "إذا تمت الترجمة من صورة طبق الأصل معتمدة، فعلى المترجم أن يختم الصورة والترجمة معًا."] },
+      { "type": "h2", "text": "أستراليا" },
+      { "type": "p", "text": "في المستندات المرفقة بطلب التأشيرة الإلكتروني، يجب أن ينجز الترجمة خارج أستراليا مترجم مؤهل، وأن يضيف إليها البيانات المذكورة في الجدول. أما طلبات جواز السفر الأسترالي فلها إجراء مختلف، فلا تطبق عليها قاعدة التأشيرات." },
+      { "type": "h2", "text": "قبل أن تطلب الترجمة" },
+      { "type": "ol", "items": ["ابحث عن القائمة الرسمية الحالية لنوع التأشيرة أو البرنامج الذي تقدم عليه، واحتفظ بنسخة منها.", "أرسلها إلى المترجم مع مستنداتك وصفحة جواز السفر.", "إذا كنت تقدّم إلى كندا، فاسأل أي مترجم، ونحن منهم، عن العضوية المهنية والإقرار المشفوع بيمين قبل أن تدفع.", "عند استلام الترجمة، قارنها بالجدول بندًا بندًا، وتأكد من ترجمة الأختام والملاحظات المكتوبة بخط اليد."] },
+      { "type": "note", "text": "للجامعات والهيئات المهنية شروطها الخاصة، وقد تختلف عن شروط التأشيرة. الترجمة الصحيحة تجنبك مشكلة شائعة، لكنها لا تضمن الحصول على التأشيرة. وهذه معلومات عامة وليست استشارة قانونية." }
+    ]
+  },
+  "sources": [
+    { "title": "GOV.UK: Visiting the UK, guide to supporting documents", "url": "https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk" },
+    { "title": "Commonwealth Scholarship Commission: applying for a Student visa", "url": "https://cscuk.fcdo.gov.uk/pre-award/scholars/applying-for-a-student-visa/" },
+    { "title": "US regulations: 8 CFR 103.2(b)(3), Translations", "url": "https://www.law.cornell.edu/cfr/text/8/103.2" },
+    { "title": "US State Department: Civil Documents", "url": "https://travel.state.gov/content/visas/en/immigrate/immigrant-process/documents/Supporting_documents.html" },
+    { "title": "US Embassy Cairo: immigrant visa interview instructions", "url": "https://travel.state.gov/content/travel/en/us-visas/Supplements/Supplements_by_Post/CRO-Cairo.html" },
+    { "title": "Canada (IRCC): translation of supporting documents", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/translation.html" },
+    { "title": "Australia, Department of Home Affairs: attach documents", "url": "https://immi.homeaffairs.gov.au/help-text/eplus/Pages/elp-h1470.aspx" }
+  ]
+}
