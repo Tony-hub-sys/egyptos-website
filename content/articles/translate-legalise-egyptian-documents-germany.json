@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "cta": "translation",
+  "en": {
+    "title": "Egyptian documents for Germany: translation and legalisation in the right order",
+    "description": "Foreign Ministry stamp, German translation, then embassy legalisation: the order that works for Egyptian papers, and mistakes that cost you twice.",
+    "blocks": [
+      { "type": "p", "text": "Papers for Germany often go wrong because of the order, not the translation itself. People translate first, or translate into English, and then pay again. These are the rules we found on 30 December 2026 on the pages of the German embassy's service provider in Egypt (TLScontact), the embassy's own leaflets and German university sites." },
+      { "type": "h2", "text": "First, who will receive your papers?" },
+      { "type": "table", "head": ["Where the papers go", "Language", "Who may translate"], "rows": [["Embassy legalisation in Cairo", "German, for Arabic documents", "A translator recognised by the German embassy in Cairo, or a sworn translator in Germany"], ["uni-assist, which checks applications for many German universities", "German or English", "Someone authorised to make translations under oath, or an authorised department of the school or university that issued the certificate"], ["A university directly", "Its own rule", "Its own rule: LMU Munich, for example, wants the translation made from the original certificate, not from a copy"]] },
+      { "type": "p", "text": "So one translation may not serve every step. An English translation can be fine for a university application and still be useless for legalisation." },
+      { "type": "h2", "text": "The order for legalisation" },
+      { "type": "ol", "items": ["Get the document in Arabic from the Egyptian authority that issues it.", "Have it authenticated at an Egyptian Foreign Ministry legalisation office, in or outside Cairo. The stamp must be readable, with the number, date, signature, name and seal, and no more than one year old.", "Have it translated into German by a translator the embassy recognises.", "Book an appointment with TLScontact and hand the papers in. They are passed to the embassy, which decides."] },
+      { "type": "p", "text": "Legalisation confirms that the signature and seal are genuine. The embassy must also know the signature of the ministry official. If it doesn't, you have to go back to the ministry and repeat that step." },
+      { "type": "h2", "text": "Don't order the English version of a civil certificate" },
+      { "type": "p", "text": "TLScontact says civil certificates issued in English by the Egyptian authorities are not accepted for legalisation. Ask for the Arabic one and have it translated into German." },
+      { "type": "p", "text": "University papers are different. A certificate or transcript that the university originally issued in English can be legalised without a translation. An Arabic certificate that was later translated into English can't be. If your faculty offers both, ask which one is the original." },
+      { "type": "h2", "text": "When you may not need legalisation" },
+      { "type": "p", "text": "Since June 2023, people applying for a work visa as skilled workers with a degree, for the EU Blue Card, or as researchers with a hosting agreement don't need to legalise the university degree. They hand in the original with a copy and a certified translation. This is about the degree only, so check every other paper on your list. The embassy's student visa leaflet still asks for school and university certificates to be legalised." },
+      { "type": "h2", "text": "What it costs at TLScontact" },
+      { "type": "p", "text": "On 30 December 2026 the fees page listed EGP 1,830 for legalisation, plus a service fee of EGP 295 per legalised document. The amounts in pounds move with the euro. Translation and the ministry stamp are separate." },
+      { "type": "h2", "text": "Before you pay anyone" },
+      { "type": "ol", "items": ["Get the current checklist for your visa or university and save a copy.", "Mark each paper: needs legalisation, needs translation, or both.", "If it needs legalisation, ask any translation office, including ours, whether the translator is on the embassy's list. If not, that translation won't work for this step.", "Check that names match your passport in every translation."] },
+      { "type": "note", "text": "Some of the embassy leaflets we read are several years old, and rules change, so confirm with the embassy or TLScontact before you start. Good papers avoid delays, but nobody can guarantee a visa or a university place. This is general information, not legal advice." }
+    ]
+  },
+  "ar": {
+    "title": "أوراقك المصرية لألمانيا: الترجمة والتصديق بالترتيب الصحيح",
+    "description": "ختم الخارجية، ثم الترجمة إلى الألمانية، ثم تصديق السفارة: الترتيب الصحيح للأوراق المصرية، والأخطاء التي تجعلك تدفع مرتين.",
+    "blocks": [
+      { "type": "p", "text": "كثير من مشكلات الأوراق المطلوبة لألمانيا سببها الترتيب، لا الترجمة نفسها. فهناك من يترجم أولًا، أو يترجم إلى الإنجليزية، ثم يضطر إلى الدفع مرة أخرى. جمعنا هنا ما وجدناه يوم 30 ديسمبر 2026 في صفحات شركة TLScontact التي تستلم أوراق السفارة الألمانية في مصر، وفي نشرات السفارة ومواقع الجامعات الألمانية." },
+      { "type": "h2", "text": "اسأل أولًا: من سيستلم أوراقك؟" },
+      { "type": "table", "head": ["الجهة", "لغة الترجمة", "من يحق له أن يترجم"], "rows": [["تصديق السفارة الألمانية في القاهرة", "الألمانية، للمستندات العربية", "مترجم تعترف به السفارة الألمانية في القاهرة، أو مترجم محلّف في ألمانيا"], ["هيئة uni-assist التي تراجع طلبات عدد كبير من الجامعات الألمانية", "الألمانية أو الإنجليزية", "مترجم مخوّل بالترجمة المحلّفة، أو قسم مخوّل بذلك في المدرسة أو الجامعة التي أصدرت الشهادة"], ["الجامعة مباشرة", "حسب شروطها", "حسب شروطها: جامعة ميونخ LMU مثلًا تشترط أن تكون الترجمة من أصل الشهادة لا من صورة"]] },
+      { "type": "p", "text": "معنى هذا أن ترجمة واحدة قد لا تكفي لكل الخطوات. فقد تصلح الترجمة الإنجليزية للتقديم في الجامعة، ولا تنفعك في تصديق السفارة." },
+      { "type": "h2", "text": "ترتيب خطوات التصديق" },
+      { "type": "ol", "items": ["استخرج المستند بالعربية من الجهة المصرية المختصة.", "وثّقه في أحد مكاتب التصديقات التابعة لوزارة الخارجية المصرية، في القاهرة أو خارجها. يجب أن يكون الختم مقروءًا، وفيه الرقم والتاريخ والتوقيع والاسم وخاتم الجهة، وألا يكون قد مضى عليه أكثر من سنة.", "ترجمه إلى الألمانية عند مترجم تعترف به السفارة.", "احجز موعدًا في TLScontact وسلّم الأوراق، وهي ترسلها إلى السفارة صاحبة القرار."] },
+      { "type": "p", "text": "التصديق يعني أن التوقيع والخاتم صحيحان. ويجب أيضًا أن يكون توقيع موظف الخارجية معروفًا لدى السفارة، وإلا فستعود إلى الوزارة وتكرر هذه الخطوة." },
+      { "type": "h2", "text": "لا تستخرج شهادات الأحوال المدنية بالإنجليزية" },
+      { "type": "p", "text": "توضح TLScontact أن شهادات الأحوال المدنية التي تصدرها الجهات المصرية بالإنجليزية لا تُقبل للتصديق. فاستخرج النسخة العربية، ثم ترجمها إلى الألمانية." },
+      { "type": "p", "text": "أما أوراق الجامعة فلها حكم آخر. إذا أصدرت الجامعة الشهادة أو بيان الدرجات بالإنجليزية من الأصل، فيمكن تصديقها بلا ترجمة. وإذا كانت الشهادة عربية ثم تُرجمت إلى الإنجليزية، فلا يمكن تصديق هذه الترجمة. فإن كانت كليتك تصدر النسختين، فاسأل أيهما الأصل." },
+      { "type": "h2", "text": "متى لا تحتاج إلى التصديق؟" },
+      { "type": "p", "text": "منذ يونيو 2023 لا يلزم تصديق الشهادة الجامعية لمن يطلب تأشيرة عمل بصفته من العمالة الماهرة الحاصلة على مؤهل جامعي، ولا لمن يطلب البطاقة الزرقاء الأوروبية، ولا للباحث الذي لديه اتفاقية استضافة. يكفي أن يقدم أصل الشهادة وصورة منها مع ترجمة معتمدة. وهذا يخص الشهادة الجامعية وحدها، فراجع بقية الأوراق في قائمتك. أما نشرة السفارة الخاصة بتأشيرة الدراسة فما زالت تطلب تصديق الشهادات المدرسية والجامعية." },
+      { "type": "h2", "text": "الرسوم" },
+      { "type": "p", "text": "تنشر TLScontact رسوم التصديق ورسوم الخدمة عن كل مستند في صفحتها الرسمية، وتتغير قيمتها بالجنيه مع سعر اليورو، فراجعها قبل موعدك. الرابط في نهاية المقال. أما الترجمة وختم الخارجية فتكلفتهما منفصلة." },
+      { "type": "h2", "text": "قبل أن تدفع لأي جهة" },
+      { "type": "ol", "items": ["ابحث عن القائمة الحالية الخاصة بتأشيرتك أو جامعتك، واحتفظ بنسخة منها.", "اكتب بجانب كل ورقة: تحتاج إلى تصديق، أم ترجمة، أم الاثنين معًا.", "إذا كانت الورقة تحتاج إلى تصديق، فاسأل أي مكتب ترجمة، ونحن منهم، هل المترجم مدرج في قائمة السفارة؟ فإن لم يكن كذلك، فلن تنفعك ترجمته في هذه الخطوة.", "تأكد أن الأسماء في كل ترجمة مطابقة لجواز السفر."] },
+      { "type": "note", "text": "بعض نشرات السفارة التي راجعناها صدرت قبل عدة سنوات، والشروط تتغير، فتأكد من السفارة أو من TLScontact قبل أن تبدأ. الأوراق السليمة تجنبك التأخير، لكن لا أحد يستطيع أن يضمن لك التأشيرة أو القبول الجامعي. وهذه معلومات عامة وليست استشارة قانونية." }
+    ]
+  },
+  "sources": [
+    { "title": "TLScontact Egypt for the German embassy: legalisation process", "url": "https://legalization-de.tlscontact.com/en-us/country/eg/vac/egCAI2de/application-process" },
+    { "title": "TLScontact Egypt for the German embassy: legalisation fees", "url": "https://legalization-de.tlscontact.com/en-us/country/eg/vac/egCAI2de/application-fees" },
+    { "title": "German embassy Cairo: legalisation leaflet, January 2019 (PDF, German)", "url": "https://kairo.diplo.de/resource/blob/1495800/48954e026b5dcd0fcf38be67e1e48d0d/merkblatt-zu-legalisationen-data.pdf" },
+    { "title": "German embassy Cairo: student visa leaflet, July 2024 (PDF)", "url": "https://kairo.diplo.de/blob/2573898/8ad1d8de5b6d7cbe9309f3fbd6d3af18/240714-studium-englisch-data.pdf" },
+    { "title": "uni-assist: educational certificates and translations", "url": "https://www.uni-assist.de/en/how-to-apply/assemble-your-documents/translations/" },
+    { "title": "LMU Munich: certified copies and translations", "url": "https://www.lmu.de/en/study/degree-students/applications-for-admission/certified-copies-and-translations/index.html" }
+  ]
+}
