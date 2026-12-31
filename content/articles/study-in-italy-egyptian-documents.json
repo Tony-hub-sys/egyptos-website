@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "cta": "translation",
+  "en": {
+    "title": "Studying in Italy from Egypt: which papers to translate, and into which language",
+    "description": "Declaration of Value or CIMEA, Italian or English translation, and the order of stamps in Cairo for Egyptian students applying to Italian universities.",
+    "blocks": [
+      { "type": "p", "text": "Italian universities don't all ask for the same thing. One accepts an English translation, another wants an official Italian one. If you translate before you know which applies to you, you may pay twice. This is what we found on 31 December 2026 on the pages of the Italian Embassy in Cairo and of five Italian universities." },
+      { "type": "h2", "text": "What each university says" },
+      { "type": "table", "head": ["University", "Translation", "Proof that your certificate is valid"], "rows": [["Bologna", "Italian or English. Papers issued in English, French or Spanish need no translation", "Declaration of Value, or certificates such as those from CIMEA"], ["Florence", "An official translation, unless the paper is in English, French or Spanish", "Declaration of Value, or CIMEA statements if you can't get one"], ["Sapienza, Rome", "A sworn translation into Italian or English. Papers issued in English need none", "CIMEA statements or a Declaration of Value, depending on the case"], ["Perugia, in its sheet for Egypt (undated)", "The school certificate and grade report, with an official Italian translation unless they are in English, French or Spanish", "A CIMEA verification statement, plus a second document from its list"]] },
+      { "type": "p", "text": "So before you order anything, open your own university's page for international students and look for two things: the translation language, and which proof it accepts." },
+      { "type": "h2", "text": "Two names you will keep seeing" },
+      { "type": "ul", "items": ["Declaration of Value (Dichiarazione di Valore, or DOV): a document from the Italian embassy or consulate that describes your certificate. It does not mean automatic recognition in Italy.", "CIMEA: the Italian centre that issues statements comparing and verifying foreign certificates. You apply to it online."] },
+      { "type": "p", "text": "You often need one route, not both. Paying for a DOV when your university wants CIMEA, or the reverse, costs you time close to the deadline." },
+      { "type": "h2", "text": "If you need a Declaration of Value in Cairo" },
+      { "type": "p", "text": "The embassy sets this order for the certificate:" },
+      { "type": "ol", "items": ["Have the original stamped by the legalisation office of the Egyptian Foreign Ministry.", "Have it translated into Italian.", "Have it legalised by the legalisation office of the embassy's consular section."] },
+      { "type": "p", "text": "Then you hand in the signed application form, a copy of your passport or ID card, the original certificate, and copies of the certificate and its translation. You must apply and collect in person. Only a direct relative can do it for you, with the embassy's delegation form and copies of both IDs. You pay when you apply." },
+      { "type": "p", "text": "Note the language: a DOV needs an Italian translation, even if your university would accept English." },
+      { "type": "h2", "text": "Birth certificates and other civil papers" },
+      { "type": "p", "text": "Ask at the Civil Status office in Abbaseya, Cairo, before you pay a translator. The embassy says it issues bilingual certificates that already include the Italian translation, and strongly recommends them. For other Egyptian papers, the embassy receives legalisation requests through the VFS centres in Cairo and Alexandria, by appointment. The original must already carry the Egyptian Foreign Ministry stamp." },
+      { "type": "h2", "text": "Dates and language level" },
+      { "type": "ul", "items": ["If you need a visa, you also pre-enrol on the Universitaly website. The University of Turin gives 15 July 2027 as its deadline for 2027-2028. Other universities may set other dates.", "Turin says you can apply for one programme only on Universitaly, and that an application for the wrong academic year is not considered.", "For courses taught in Italian, Turin and Sapienza ask non-EU applicants living abroad for a B2 certificate in Italian of the type called CLIQ. Sapienza also has its own test. For courses taught in English, check which English test your course accepts.", "Sapienza asks for at least 12 years of schooling before a bachelor's degree. If you studied for fewer, ask the university what can make up the difference."] },
+      { "type": "h2", "text": "A plan that avoids paying twice" },
+      { "type": "ol", "items": ["Choose the course and save a copy of its document list.", "Write next to each paper: Italian, English or no translation.", "Find out whether you need a DOV or CIMEA.", "If the Foreign Ministry stamp is needed, get it before translating, so that the translation includes the stamp.", "Ask any translation office, including ours, whether it can translate into the language you need, and ask the university or the embassy whether they accept that translator. The embassy pages we read don't name approved translators.", "Check that your name is spelled as in your passport on every page."] },
+      { "type": "note", "text": "We could not confirm embassy fees or processing times, so ask the embassy or VFS directly. Rules change and each university decides for itself. Good papers avoid delays, but nobody can guarantee a place or a visa. This is general information, not legal advice." }
+    ]
+  },
+  "ar": {
+    "title": "الدراسة في إيطاليا من مصر: أي أوراق تترجمها وإلى أي لغة؟",
+    "description": "إفادة القيمة DOV أم شهادة CIMEA؟ ترجمة إيطالية أم إنجليزية؟ وما ترتيب الأختام في القاهرة؟ دليل للطلاب المصريين.",
+    "blocks": [
+      { "type": "p", "text": "الجامعات الإيطالية لا تطلب كلها الشيء نفسه. فهناك جامعة تقبل الترجمة الإنجليزية، وأخرى تشترط ترجمة رسمية إلى الإيطالية. وإذا ترجمت أوراقك قبل أن تعرف المطلوب منك، فقد تدفع مرتين. جمعنا هنا ما وجدناه يوم 31 ديسمبر 2026 في صفحات السفارة الإيطالية بالقاهرة وخمس جامعات إيطالية." },
+      { "type": "h2", "text": "ماذا تطلب كل جامعة؟" },
+      { "type": "table", "head": ["الجامعة", "الترجمة", "ما يثبت صحة شهادتك"], "rows": [["بولونيا", "إلى الإيطالية أو الإنجليزية. والأوراق الصادرة بالإنجليزية أو الفرنسية أو الإسبانية لا تحتاج إلى ترجمة", "إفادة القيمة DOV، أو شهادات مثل شهادات CIMEA"], ["فلورنسا", "ترجمة رسمية، إلا إذا كانت الورقة بالإنجليزية أو الفرنسية أو الإسبانية", "إفادة القيمة DOV، أو شهادات CIMEA إذا تعذر الحصول عليها"], ["سابينزا في روما", "ترجمة محلّفة إلى الإيطالية أو الإنجليزية. والأوراق الصادرة بالإنجليزية لا تحتاج إلى ترجمة", "شهادات CIMEA أو إفادة القيمة DOV، حسب الحالة"], ["بيروجيا، في نشرتها الخاصة بمصر (بلا تاريخ)", "شهادة الثانوية العامة وبيان الدرجات مع ترجمة رسمية إلى الإيطالية، إلا إذا كانت الأوراق بالإنجليزية أو الفرنسية أو الإسبانية", "شهادة تحقق من CIMEA، ومعها مستند ثانٍ من قائمة الجامعة"]] },
+      { "type": "p", "text": "لذلك افتح صفحة الطلاب الدوليين في موقع جامعتك قبل أن تطلب أي ترجمة، وابحث عن أمرين: لغة الترجمة، ونوع الإثبات الذي تقبله." },
+      { "type": "h2", "text": "اسمان ستقابلهما كثيرًا" },
+      { "type": "ul", "items": ["إفادة القيمة (Dichiarazione di Valore واختصارها DOV): مستند تصدره السفارة أو القنصلية الإيطالية ويصف شهادتك. وهو لا يعني أن شهادتك أصبحت معترفًا بها تلقائيًا في إيطاليا.", "CIMEA: المركز الإيطالي الذي يصدر شهادات مقارنة المؤهلات الأجنبية والتحقق منها. والتقديم إليه عبر الإنترنت."] },
+      { "type": "p", "text": "في حالات كثيرة يكفيك أحد الطريقين. فإذا دفعت مقابل إفادة القيمة وجامعتك تريد CIMEA، أو العكس، ضاع منك وقت تحتاج إليه قبل الموعد النهائي." },
+      { "type": "h2", "text": "إذا كنت تحتاج إلى إفادة القيمة من القاهرة" },
+      { "type": "p", "text": "تحدد السفارة هذا الترتيب للشهادة:" },
+      { "type": "ol", "items": ["اختم أصل الشهادة من مكتب التصديقات التابع لوزارة الخارجية المصرية.", "ترجمها إلى الإيطالية.", "صدّقها من مكتب التصديقات في القسم القنصلي بالسفارة."] },
+      { "type": "p", "text": "بعد ذلك تقدم نموذج الطلب موقعًا، وصورة جواز السفر أو البطاقة، وأصل الشهادة، وصورة من الشهادة ومن ترجمتها. ويجب أن تقدم الطلب وتستلم الإفادة بنفسك. ولا ينوب عنك إلا قريب مباشر، بنموذج التفويض الخاص بالسفارة وصورة من بطاقتي الطرفين. ويكون الدفع عند تقديم الطلب." },
+      { "type": "p", "text": "انتبه إلى اللغة: إفادة القيمة تحتاج إلى ترجمة إيطالية، حتى لو كانت جامعتك تقبل الإنجليزية." },
+      { "type": "h2", "text": "شهادة الميلاد وأوراق الأحوال المدنية" },
+      { "type": "p", "text": "اسأل في مصلحة الأحوال المدنية بالعباسية قبل أن تدفع لأي مترجم. فالسفارة تقول إن المصلحة تصدر شهادات بلغتين تتضمن الترجمة الإيطالية، وتنصح بها بشدة. أما الأوراق المصرية الأخرى، فتستقبل السفارة طلبات تصديقها عن طريق مركزي VFS في القاهرة والإسكندرية بموعد مسبق، بشرط أن يكون الأصل مختومًا من وزارة الخارجية المصرية." },
+      { "type": "h2", "text": "المواعيد ومستوى اللغة" },
+      { "type": "ul", "items": ["إذا كنت تحتاج إلى تأشيرة، فعليك أيضًا التسجيل المسبق في موقع Universitaly. تحدد جامعة تورينو يوم 15 يوليو 2027 آخر موعد لديها للعام الدراسي 2027-2028، وقد تختلف المواعيد في الجامعات الأخرى.", "توضح جامعة تورينو أنك تستطيع التقديم لبرنامج واحد فقط على Universitaly، وأن الطلب المقدم لعام دراسي خاطئ لا يُنظر فيه.", "للدراسة بالإيطالية تطلب جامعتا تورينو وسابينزا من المتقدمين المقيمين خارج إيطاليا من غير مواطني الاتحاد الأوروبي شهادة بمستوى B2 في اللغة الإيطالية من النوع المسمى CLIQ، ولدى سابينزا أيضًا اختبار خاص بها. أما البرامج التي تُدرَّس بالإنجليزية، فراجع اختبار اللغة الذي يقبله برنامجك.", "تشترط سابينزا 12 سنة دراسية على الأقل قبل مرحلة البكالوريوس. فإن كانت سنوات دراستك أقل، فاسأل الجامعة عما يعوّض الفرق."] },
+      { "type": "h2", "text": "خطة تجنبك الدفع مرتين" },
+      { "type": "ol", "items": ["اختر البرنامج واحتفظ بنسخة من قائمة أوراقه.", "اكتب بجانب كل ورقة: ترجمة إيطالية، أم إنجليزية، أم بلا ترجمة.", "اعرف هل تحتاج إلى إفادة القيمة DOV أم إلى CIMEA.", "إذا كان ختم الخارجية مطلوبًا، فاحصل عليه قبل الترجمة حتى تشمل الترجمة الختم.", "اسأل أي مكتب ترجمة، ونحن منهم، هل يترجم إلى اللغة المطلوبة، واسأل الجامعة أو السفارة هل تقبل هذا المترجم. فصفحات السفارة التي قرأناها لا تذكر أسماء مترجمين معتمدين.", "تأكد أن اسمك مكتوب كما في جواز السفر في كل صفحة."] },
+      { "type": "note", "text": "لم نتمكن من تأكيد رسوم السفارة ولا مدة إنجاز الطلبات، فاسأل السفارة أو مركز VFS مباشرة. الشروط تتغير، وكل جامعة تقرر لنفسها. الأوراق السليمة تجنبك التأخير، لكن لا أحد يستطيع أن يضمن لك القبول أو التأشيرة. وهذه معلومات عامة وليست استشارة قانونية." }
+    ]
+  },
+  "sources": [
+    { "title": "Italian Embassy in Cairo: Declaration of Value (Italian)", "url": "https://ambilcairo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/studi-e-dichiarazioni-di-valore-di-titoli-di-studio-e-professionali-rilasciati-in-egitto/dichiarazioni-di-valore/" },
+    { "title": "Italian Embassy in Cairo: translation and legalisation of documents (Italian)", "url": "https://ambilcairo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/traduzione-e-legalizzazione-dei-documenti/" },
+    { "title": "University of Bologna: Declaration of Value, translation and legalisation", "url": "https://www.unibo.it/en/teaching/enrolment-transfer-and-final-examination/declaration-of-value-translation-and-legalization" },
+    { "title": "University of Florence: qualifications obtained abroad", "url": "https://www.unifi.it/en/study-us/your-learning-path/start-your-enrolment/international-students/study-titles-obtained" },
+    { "title": "Sapienza University of Rome: documents for bachelor's courses, May 2026 (PDF)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/universitaly_mandatory_docs_bachelor_and_single-cycle_courses.pdf" },
+    { "title": "University of Perugia: requirements for Egypt (PDF)", "url": "https://www.unipg.it/files/pagine/1993/egypt_en.pdf" },
+    { "title": "University of Turin: application for international students, 2027-2028", "url": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students" }
+  ]
+}
