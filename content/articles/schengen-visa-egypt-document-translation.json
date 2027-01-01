@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-01",
+  "cta": "translation",
+  "en": {
+    "title": "Schengen visa from Egypt: which papers to translate, and into which language",
+    "description": "Italy asks for Italian, Portugal for English, Belgium for a sworn translator. What nine Schengen countries ask of applicants in Egypt.",
+    "blocks": [
+      { "type": "p", "text": "The Schengen visa is one visa, but the translation rules are not the same. An English translation that suits Portugal does not match what Italy's tourist checklist asks for. This is what we found on 1 January 2027 in the checklists that embassies and visa centres publish for people applying from Egypt for a short stay." },
+      { "type": "h2", "text": "Translation language, country by country" },
+      { "type": "table", "head": ["Country", "What its list says", "Watch out for"], "rows": [
+        ["Italy (tourism)", "Papers already issued in both languages, or translated into Italian", "English is not mentioned as an alternative"],
+        ["Germany (business, August 2025)", "A \"recognised\" translation into German or English for all Arabic papers", "The sheet does not explain what \"recognised\" means, so ask"],
+        ["Greece (tourism)", "English or Greek", "The commercial register, tax card and movement certificate must be translated at the Greek community only"],
+        ["Spain (transit list)", "Spanish or English", "The list also mentions a translation of the national ID. We could not open the tourist list"],
+        ["Portugal", "English", "Applies to papers issued in Arabic"],
+        ["Belgium (professional visit)", "A sworn translator's translation. The list accepts English, Dutch, French and German", "An Arabic paper without a translation is not considered"],
+        ["Poland", "English or Polish", "Bank statements need translating too"],
+        ["Czech Republic (tourism)", "English or Czech", "A missing translation counts as a missing document"],
+        ["Denmark (tourism)", "English, Arabic and Danish are accepted", "It still asks for a translation of bank statements"]
+      ] },
+      { "type": "p", "text": "France is not in the table because we did not check its list. See the France-Visas website or ask the visa centre. Where the table names a type of visit, other types may have a different list." },
+      { "type": "h2", "text": "The papers that usually need translating" },
+      { "type": "ul", "items": [
+        "Family register extract (qeid aa'ili). Italy, Denmark, Portugal and the Czech Republic ask for it. Greece asks for the family register if you are married or divorced, and the individual one if you are single.",
+        "Movement certificate from the passports authority, known as the Mogamma certificate. Many lists ask for it if this is your first application or your old passport is lost.",
+        "Work letter with your start date, job title and salary. Some countries also want your leave approval in it.",
+        "Commercial register and tax card, if you own a business.",
+        "Proof of enrolment, for school and university students.",
+        "Birth certificate and the parents' notarised consent, for a minor travelling without one or both parents."
+      ] },
+      { "type": "h2", "text": "Papers you may not need to translate" },
+      { "type": "p", "text": "Ask for the English version first. Your bank may be able to print the statement in English, and your employer can write the letter in English. Most of the lists we read want six months of bank activity, and several want the bank's stamp and signature. Belgium's professional list asks for three months. Greece wants the statement in English, your name included, with every page stamped." },
+      { "type": "h2", "text": "Don't translate too early" },
+      { "type": "p", "text": "Papers go out of date. Greece accepts documents for only one month from the day they were issued, Poland says three months, and Norway's list says six. If you order the family register and its translation long before your appointment, you may have to pay for both again." },
+      { "type": "h2", "text": "The rules every Schengen country shares" },
+      { "type": "ul", "items": [
+        "Apply to the country where you will spend the longest time. If your stays are equal, apply to the first one you will enter.",
+        "Apply no earlier than 6 months and no later than 15 days before you travel. A decision normally takes 15 days and can take up to 45.",
+        "The fee is 90 euros for adults and 45 euros for children aged 6 to 12. The visa centre may add its own charge.",
+        "Your passport should be valid for at least 3 months after you leave the Schengen area.",
+        "You need travel medical insurance. The lists we read that state an amount ask for cover of at least 30,000 euros."
+      ] },
+      { "type": "h2", "text": "A plan that avoids paying twice" },
+      { "type": "ol", "items": [
+        "Decide which country you must apply to, then download its list for your type of visit.",
+        "Mark each paper: already in English, needs translating, or must be translated at a particular place.",
+        "Book the appointment, then request the papers with the shortest validity.",
+        "Send the translator the list, clear scans of both sides and your passport page, so that your name matches it letter for letter.",
+        "Ask the translator, including us, two questions before paying: do you translate into this language, and do you meet the wording on my list, such as \"sworn\"?",
+        "Check the names, dates, figures and stamps in every translation, and keep a copy."
+      ] },
+      { "type": "note", "text": "Most of these lists carry no date and can change, so go by the one you download for your own appointment. A correct translation removes one cause of delay, but nobody can guarantee a visa. This is general information, not legal advice." }
+    ]
+  },
+  "ar": {
+    "title": "تأشيرة شنغن من مصر: أي أوراق تترجمها وإلى أي لغة؟",
+    "description": "إيطاليا تطلب الإيطالية، والبرتغال الإنجليزية، وبلجيكا مترجمًا محلّفًا. ماذا تطلب تسع دول من دول شنغن من المتقدمين في مصر؟",
+    "blocks": [
+      { "type": "p", "text": "تأشيرة شنغن واحدة، لكن شروط الترجمة ليست واحدة. فالترجمة الإنجليزية التي تناسب البرتغال لا توافق ما تطلبه قائمة إيطاليا للسياحة. جمعنا هنا ما وجدناه يوم 1 يناير 2027 في القوائم التي تنشرها السفارات ومراكز التأشيرات لمن يقدّم من مصر على زيارة قصيرة." },
+      { "type": "h2", "text": "لغة الترجمة في كل دولة" },
+      { "type": "table", "head": ["الدولة", "ماذا تقول قائمتها؟", "انتبه إلى"], "rows": [
+        ["إيطاليا (سياحة)", "أوراق صادرة باللغتين من الأصل، أو مترجمة إلى الإيطالية", "لا تذكر القائمة الإنجليزية بديلًا"],
+        ["ألمانيا (أعمال، أغسطس 2025)", "ترجمة «معترف بها» إلى الألمانية أو الإنجليزية لكل الأوراق العربية", "لا توضح النشرة معنى «معترف بها»، فاسأل قبل أن تدفع"],
+        ["اليونان (سياحة)", "الإنجليزية أو اليونانية", "السجل التجاري والبطاقة الضريبية وشهادة التحركات تُترجم لدى الجالية اليونانية فقط"],
+        ["إسبانيا (قائمة العبور «ترانزيت»)", "الإسبانية أو الإنجليزية", "تذكر القائمة أيضًا ترجمة بطاقة الرقم القومي. ولم نتمكن من فتح قائمة السياحة"],
+        ["البرتغال", "الإنجليزية", "ينطبق ذلك على الأوراق الصادرة بالعربية"],
+        ["بلجيكا (زيارة مهنية)", "ترجمة من مترجم محلّف. واللغات المقبولة هي الإنجليزية والهولندية والفرنسية والألمانية", "أي ورقة عربية بلا ترجمة لا يُنظر فيها"],
+        ["بولندا", "الإنجليزية أو البولندية", "كشف الحساب البنكي يحتاج إلى ترجمة أيضًا"],
+        ["التشيك (سياحة)", "الإنجليزية أو التشيكية", "غياب الترجمة يُحسب كأن الورقة نفسها ناقصة"],
+        ["الدنمارك (سياحة)", "تقبل الأوراق بالإنجليزية والعربية والدنماركية", "ومع ذلك تطلب ترجمة كشف الحساب البنكي"]
+      ] },
+      { "type": "p", "text": "فرنسا ليست في الجدول لأننا لم نراجع قائمتها، فارجع إلى موقع France-Visas أو اسأل مركز التأشيرات. وإذا ذكر الجدول نوع زيارة محددًا، فقد تختلف القائمة في الأنواع الأخرى." },
+      { "type": "h2", "text": "الأوراق التي تحتاج إلى ترجمة في الغالب" },
+      { "type": "ul", "items": [
+        "القيد العائلي: تطلبه إيطاليا والدنمارك والبرتغال والتشيك. أما اليونان فتطلب القيد العائلي من المتزوج والمطلق، والقيد الفردي من الأعزب.",
+        "شهادة التحركات من الجوازات، وتُعرف بشهادة المجمع: تطلبها قوائم كثيرة إذا كنت تقدّم لأول مرة أو فقدت جوازك القديم.",
+        "خطاب جهة العمل، وفيه تاريخ التعيين والوظيفة والراتب. وتريد بعض الدول أن يذكر الموافقة على الإجازة أيضًا.",
+        "السجل التجاري والبطاقة الضريبية لأصحاب الأعمال.",
+        "إثبات القيد لطلاب المدارس والجامعات.",
+        "شهادة الميلاد وموافقة الوالدين الموثقة للقاصر الذي يسافر دون والديه أو دون أحدهما."
+      ] },
+      { "type": "h2", "text": "أوراق قد لا تحتاج إلى ترجمتها" },
+      { "type": "p", "text": "اطلب النسخة الإنجليزية أولًا. فقد يستطيع البنك أن يطبع لك كشف الحساب بالإنجليزية، وتستطيع جهة عملك أن تكتب الخطاب بالإنجليزية. ومعظم القوائم التي قرأناها تطلب حركة الحساب في آخر ستة أشهر، ويشترط عدد منها ختم البنك وتوقيعه. أما قائمة بلجيكا للزيارة المهنية فتطلب ثلاثة أشهر. وتريد اليونان الكشف بالإنجليزية، بما في ذلك اسمك، مع ختم كل صفحة." },
+      { "type": "h2", "text": "لا تترجم قبل الموعد بوقت طويل" },
+      { "type": "p", "text": "للأوراق مدة صلاحية. فاليونان تقبل المستند خلال شهر واحد فقط من تاريخ إصداره، وبولندا خلال ثلاثة أشهر، وقائمة النرويج تذكر ستة أشهر. وإذا استخرجت القيد العائلي وترجمته قبل موعدك بمدة طويلة، فقد تدفع ثمن الاثنين مرة أخرى." },
+      { "type": "h2", "text": "قواعد مشتركة بين دول شنغن" },
+      { "type": "ul", "items": [
+        "قدّم إلى الدولة التي ستقضي فيها أطول مدة. وإذا تساوت المدد، فقدّم إلى أول دولة ستدخلها.",
+        "لا تقدّم قبل السفر بأكثر من 6 أشهر ولا بأقل من 15 يومًا. ويصدر القرار عادة خلال 15 يومًا، وقد يصل إلى 45 يومًا.",
+        "الرسوم 90 يورو للبالغين و45 يورو للأطفال من سن 6 إلى 12 سنة. وقد يضيف مركز التأشيرات رسوم خدمة.",
+        "يجب أن يبقى جواز السفر ساريًا 3 أشهر على الأقل بعد خروجك من منطقة شنغن.",
+        "تحتاج إلى تأمين طبي للسفر. والقوائم التي قرأناها وتذكر مبلغًا تطلب تغطية لا تقل عن 30,000 يورو."
+      ] },
+      { "type": "h2", "text": "خطة تجنبك الدفع مرتين" },
+      { "type": "ol", "items": [
+        "حدد الدولة التي يجب أن تقدّم إليها، ثم نزّل قائمتها الخاصة بنوع زيارتك.",
+        "اكتب بجانب كل ورقة: موجودة بالإنجليزية، أو تحتاج إلى ترجمة، أو تُترجم في جهة محددة.",
+        "احجز الموعد، ثم استخرج الأوراق ذات الصلاحية الأقصر.",
+        "أرسل إلى المترجم القائمة، وصورًا واضحة لوجهي كل ورقة، وصفحة جواز السفر، حتى يطابق اسمك الجواز حرفًا بحرف.",
+        "اسأل المترجم، ونحن منهم، سؤالين قبل الدفع: هل تترجم إلى هذه اللغة؟ وهل ينطبق عليك الوصف المذكور في قائمتي، مثل «محلّف»؟",
+        "راجع الأسماء والتواريخ والأرقام والأختام في كل ترجمة، واحتفظ بنسخة."
+      ] },
+      { "type": "note", "text": "معظم هذه القوائم بلا تاريخ وقد تتغير، فاعتمد على القائمة التي تنزّلها لموعدك أنت. الترجمة الصحيحة تزيل سببًا من أسباب التأخير، لكن لا أحد يستطيع أن يضمن لك التأشيرة. وهذه معلومات عامة وليست استشارة قانونية." }
+    ]
+  },
+  "sources": [
+    { "title": "European Commission: applying for a Schengen visa", "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en" },
+    { "title": "Italian Embassy in Cairo: tourism visa checklist (PDF)", "url": "https://ambilcairo.esteri.it/wp-content/uploads/2026/08/18.-Turismo-inglese.pdf" },
+    { "title": "German Embassy in Cairo: business traveller factsheet, August 2025 (PDF)", "url": "https://kairo.diplo.de/resource/blob/1667152/b1af5766c4f874fc3f7a497e00d3b7e6/info-business-english-data.pdf" },
+    { "title": "VFS Global: Greece visas from Egypt", "url": "https://www.vfsglobal.com/one-pager/greece/egypt/english/" },
+    { "title": "VFS Global: Greece tourism checklist (PDF)", "url": "https://www.vfsglobal.com/one-pager/greece/egypt/english/pdf/tourism-checklist.pdf" },
+    { "title": "BLS: Spain transit visa checklist, Cairo (PDF)", "url": "https://egypt.blsspainvisa.com/assets/pdf/transit-checklist.pdf" },
+    { "title": "VFS Global: Portugal Schengen visa documents, Egypt (PDF)", "url": "https://www.vfsglobal.com/one-pager/portugal/egypt/english/pdf/schengen-visa-en.pdf" },
+    { "title": "TLScontact: Belgium professional visa documents, Egypt (PDF)", "url": "https://static.tlscontact.com/media/eg/cai/be/tlscontact_documents_list_eg2be_en_professional_visa.pdf" },
+    { "title": "Polish Embassy in Cairo: C-type Schengen visa", "url": "https://www.gov.pl/web/egypt/c-type-schengen-visa" },
+    { "title": "Czech Embassy in Cairo: tourism visa checklist (PDF)", "url": "https://mzv.gov.cz/public/38/dd/d1/5222598_3115791_Checklist_Tourism_Egypt.pdf" },
+    { "title": "Denmark: tourism checklist for Egypt (PDF)", "url": "https://um.dk/media/abdfr5op/tourism-checklist-egypt-october-2026.pdf" },
+    { "title": "Norway: visa checklist for Egypt and Libya (PDF)", "url": "https://www.norway.no/globalassets/2-world/united-arab-emirates/check-lists/new-checklist/egypt-checklist/checklist-egypt.pdf" }
+  ]
+}
